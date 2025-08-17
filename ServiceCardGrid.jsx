@@ -56,7 +56,7 @@ const data = [
   { title: "Hair Treatments & Salons", subtitle: "Ranch House", location: "Sector 21, Gurugram, India", img: img20 },
 ];
 
-// Utility to normalize query values (strip optional surrounding quotes)
+// Utility to normalize query values 
 const sanitize = (v) => {
   if (!v) return "";
   const trimmed = v.trim();
@@ -66,7 +66,7 @@ const sanitize = (v) => {
   return trimmed;a
 };
 
-// ===================== LIST PAGE (your original UI preserved) =====================
+// ===================== LIST PAGE =====================
 function ServiceCardGrid() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
@@ -349,7 +349,7 @@ function ServiceDetail() {
   );
 }
 
-// ===================== APP ROUTES (mount these where appropriate) =====================
+// ===================== APP ROUTES  =====================
 export default function AppRoutes() {
   return (
     <Router>
@@ -363,4 +363,5 @@ export default function AppRoutes() {
       </Routes>
     </Router>
   );
+
 }  
